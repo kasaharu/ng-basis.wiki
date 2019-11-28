@@ -18,6 +18,7 @@ Angular | v9.0.0-rc.3
 - TSLint
 - stylelint
 
-## Ops
+## CI & CD
 - CircleCI
+- GitHub Pages
 - Renovate
