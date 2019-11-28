@@ -2,7 +2,14 @@ Welcome to the ng-basis wiki!
 
 # README
 ## 使い方
-T.B.D
+
+```shell
+$ git clone [the-repositoryname]
+$ cd [the-repositoryname]
+$ yarn
+$ yarn ng deploy --base-href=/[the-repositoryname]/
+```
+`https://[your-username].github.io/[the-repositoryname]
 
 ## 各種バージョン
 
