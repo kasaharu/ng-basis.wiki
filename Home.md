@@ -9,7 +9,7 @@ $ cd [the-repositoryname]
 $ yarn
 $ yarn ng deploy --base-href=/[the-repositoryname]/
 ```
-`https://[your-username].github.io/[the-repositoryname]
+`https://[your-username].github.io/[the-repositoryname]` にアクセスするとデプロイされたものが見れる
 
 ## 各種バージョン
 
